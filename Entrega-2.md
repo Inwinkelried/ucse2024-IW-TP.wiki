@@ -1,2 +1,2 @@
 Diagrama de flujo de estados de usuarios
-![image](https://github.com/user-attachments/assets/4522c8f1-db44-4219-b668-6c7a15b5e1a4)
+![image](https://github.com/user-attachments/assets/52833d5c-2756-48d0-9b61-a2be68ae4d76)
