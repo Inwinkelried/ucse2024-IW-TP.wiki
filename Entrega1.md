@@ -5,6 +5,7 @@ El proyecto se basa en una página web dedicada a jugadores de pádel, con el ob
 
 Además, las personas podrán formar una comunidad, conocer gente nueva participando en turnos, o interactuar a través de foros de discusión, los cuales estarán abiertos a diversos temas relacionados con el deporte.
 # 2. Análisis competitivo
+## Online
 Actualmente, no existen alternativas a esta solución que presenten características como la de invitar a gente, aunque sí hay alternativas en cuanto a turneros online.
 
 **Donde Juego App:**  
@@ -51,7 +52,7 @@ Esta aplicación permite a los usuarios reservar canchas tanto para pádel como 
 
 En nuestra ciudad, solo se utilizan dos de estos medios: redes sociales y Donde Juego App, ambas con ciertas desventajas en cuanto al manejo y gestión de turnos.
 
-# 5. Alternativas offline
+## Offline
 
 1. Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan directamente a los clubes o complejos para reservar un turno. Es mucho mas comun realizar reservas llamando por teléfono a los complejos o enviando un mensaje, donde un encargado lleva el control de los turnos.
 
