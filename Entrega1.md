@@ -102,3 +102,9 @@ En todos los escenarios planteados, se supone que el usuario ya pasó por el pro
 4. El usuario genera una nueva discusión con un título y una descripción.
 5. Ahora, la discusión aparece en la sección de charlas activas, donde otros usuarios pueden interactuar con él haciendo recomendaciones.
 # 5. Alternativas offline
+
+1. Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan directamente a los clubes o complejos para reservar un turno. Es mucho mas comun realizar reservas llamando por teléfono a los complejos o enviando un mensaje, donde un encargado lleva el control de los turnos.
+
+2. Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente.
+
+3. Publicacion de turnos o torneos: Los complejos publican los turnos disponibles en las hisotorias de su pagina de instragram, detallando el dia y el horario, al igual que los torneos
