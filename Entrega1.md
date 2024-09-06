@@ -54,11 +54,11 @@ En nuestra ciudad, solo se utilizan dos de estos medios: redes sociales y Donde 
 
 ## Offline
 
-1. Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan directamente a los clubes o complejos para reservar un turno. Es mucho mas comun realizar reservas llamando por teléfono a los complejos o enviando un mensaje, donde un encargado lleva el control de los turnos.
+Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan directamente a los clubes o complejos para reservar un turno. Es mucho mas comun realizar reservas llamando por teléfono a los complejos o enviando un mensaje, donde un encargado lleva el control de los turnos.
 
-2. Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente.
+Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente.
 
-3. Publicacion de turnos o torneos: Los complejos publican los turnos disponibles en las hisotorias de su pagina de instragram, detallando el dia y el horario, al igual que los torneos
+Publicacion de turnos o torneos: Los complejos publican los turnos disponibles en las hisotorias de su pagina de instragram, detallando el dia y el horario, al igual que los torneos
 
 # 3. Identificación de usuarios
 ### 3. a Clases de usuario
