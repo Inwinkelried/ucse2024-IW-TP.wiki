@@ -55,10 +55,10 @@ En nuestra ciudad, solo se utilizan dos de estos medios: redes sociales y Donde 
 ## Offline
 
 Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan directamente a los clubes o complejos para reservar un turno. Es mucho mas comun realizar reservas llamando por teléfono a los complejos o enviando un mensaje, donde un encargado lleva el control de los turnos
-## Ventajas 
-Red de confianza: Al usar amigos o conocidos, los jugadores suelen estar más cómodos porque ya conocen con quién juegan
-Rápida respuesta: Grupos de WhatsApp pueden dar respuestas casi inmediatas para armar partidos en el corto plazo
-Comunicación directa: No hay intermediarios entre los jugadores, lo que facilita coordinar cambios de última hora
+*  Ventajas 
+* Red de confianza: Al usar amigos o conocidos, los jugadores suelen estar más cómodos porque ya conocen con quién juegan
+* Rápida respuesta: Grupos de WhatsApp pueden dar respuestas casi inmediatas para armar partidos en el corto plazo
+* Comunicación directa: No hay intermediarios entre los jugadores, lo que facilita coordinar cambios de última hora
 ### Desventajas
 Disponibilidad limitada: Los contactos cercanos pueden no estar disponibles en los horarios que se necesitan, reduciendo las opciones de armar partidos.
 Falta de variedad: Se limita a los mismos jugadores conocidos, lo que puede restringir la posibilidad de encontrar rivales de distintos niveles o estilos de juego.
