@@ -61,7 +61,7 @@ Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan direct
 * Rápida respuesta: Grupos de WhatsApp pueden dar respuestas casi inmediatas para armar partidos en el corto plazo
 * Comunicación directa: No hay intermediarios entre los jugadores, lo que facilita coordinar cambios de última hora
 
-** Desventajas**
+**Desventajas**
 * Disponibilidad limitada: Los contactos cercanos pueden no estar disponibles en los horarios que se necesitan, reduciendo las opciones de armar partidos
 * Falta de variedad: Se limita a los mismos jugadores conocidos, lo que puede restringir la posibilidad de encontrar rivales de distintos niveles o estilos de juego
 * Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no
