@@ -67,6 +67,7 @@ Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan direct
 * Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no
 
  Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente
+
 **Ventajas**
 
 * Red de confianza: Al usar amigos o conocidos, los jugadores suelen estar más cómodos porque ya conocen con quién juegan.
