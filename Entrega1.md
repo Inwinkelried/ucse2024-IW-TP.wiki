@@ -65,7 +65,19 @@ Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan direct
 * Disponibilidad limitada: Los contactos cercanos pueden no estar disponibles en los horarios que se necesitan, reduciendo las opciones de armar partidos
 * Falta de variedad: Se limita a los mismos jugadores conocidos, lo que puede restringir la posibilidad de encontrar rivales de distintos niveles o estilos de juego
 * Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no
-* Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente
+
+ Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente
+**Ventajas**
+
+* Red de confianza: Al usar amigos o conocidos, los jugadores suelen estar más cómodos porque ya conocen con quién juegan.
+* Rápida respuesta: Grupos de WhatsApp pueden dar respuestas casi inmediatas para armar partidos en el corto plazo.
+* Comunicación directa: No hay intermediarios entre los jugadores, lo que facilita coordinar cambios de última hora.
+
+ **Desventajas**
+
+* Disponibilidad limitada: Los contactos cercanos pueden no estar disponibles en los horarios que se necesitan, reduciendo las opciones de armar partidos.
+* Falta de variedad: Se limita a los mismos jugadores conocidos, lo que puede restringir la posibilidad de encontrar rivales de distintos niveles o estilos de juego.
+* Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no.
 
 Publicacion de turnos o torneos: Los complejos publican los turnos disponibles en las hisotorias de su pagina de instragram, detallando el dia y el horario, al igual que los torneos
 **Ventajas**
