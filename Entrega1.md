@@ -81,11 +81,12 @@ Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan direct
 * Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no.
 
 Publicacion de turnos o torneos: Los complejos publican los turnos disponibles en las hisotorias de su pagina de instragram, detallando el dia y el horario, al igual que los torneos
+
 **Ventajas**
 
-* **Alcance amplio: Las redes sociales tienen un gran número de usuarios, lo que aumenta la visibilidad de los turnos o torneos.**
-* **Sin costo: Publicar en historias de Instagram o redes sociales no tiene ningún costo para los complejos.**
-* **Interacción inmediata: Los usuarios pueden responder rápidamente a las publicaciones y reservar a través de mensajes directos.**
+* Alcance amplio: Las redes sociales tienen un gran número de usuarios, lo que aumenta la visibilidad de los turnos o torneos
+* Sin costo: Publicar en historias de Instagram o redes sociales no tiene ningún costo para los complejos
+* Interacción inmediata: Los usuarios pueden responder rápidamente a las publicaciones y reservar a través de mensajes directos
 
 **Desventajas**
 
