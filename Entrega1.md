@@ -101,4 +101,4 @@ En todos los escenarios planteados, se supone que el usuario ya pasó por el pro
 3. El usuario busca en las charlas activas alguna discusión sobre paletas con las características que desea, pero no encuentra nada relevante.
 4. El usuario genera una nueva discusión con un título y una descripción.
 5. Ahora, la discusión aparece en la sección de charlas activas, donde otros usuarios pueden interactuar con él haciendo recomendaciones.
-# 4. Alternativas offline
+# 5. Alternativas offline
