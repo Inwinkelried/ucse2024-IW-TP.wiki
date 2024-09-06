@@ -55,17 +55,30 @@ En nuestra ciudad, solo se utilizan dos de estos medios: redes sociales y Donde 
 ## Offline
 
 Reserva de turnos en persona o por teléfono: Pocos jugadores  se acercan directamente a los clubes o complejos para reservar un turno. Es mucho mas comun realizar reservas llamando por teléfono a los complejos o enviando un mensaje, donde un encargado lleva el control de los turnos
-*  Ventajas 
+**Ventajas**
 * Red de confianza: Al usar amigos o conocidos, los jugadores suelen estar más cómodos porque ya conocen con quién juegan
 * Rápida respuesta: Grupos de WhatsApp pueden dar respuestas casi inmediatas para armar partidos en el corto plazo
 * Comunicación directa: No hay intermediarios entre los jugadores, lo que facilita coordinar cambios de última hora
-### Desventajas
-Disponibilidad limitada: Los contactos cercanos pueden no estar disponibles en los horarios que se necesitan, reduciendo las opciones de armar partidos.
-Falta de variedad: Se limita a los mismos jugadores conocidos, lo que puede restringir la posibilidad de encontrar rivales de distintos niveles o estilos de juego.
-Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no.
-Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente.
+
+
+**### Desventajas**
+* Disponibilidad limitada: Los contactos cercanos pueden no estar disponibles en los horarios que se necesitan, reduciendo las opciones de armar partidos
+* Falta de variedad: Se limita a los mismos jugadores conocidos, lo que puede restringir la posibilidad de encontrar rivales de distintos niveles o estilos de juego
+* Desorganización: Coordinar por mensajes en grupo puede volverse caótico si no se lleva un registro claro de quién confirmó y quién no
+* Encontrar compañeros de juego: Para armar partidos, los jugadores suelen apoyarse en amigos o conocidos, preguntando por mensaje en grupos de WhatsApp o individualmente
 
 Publicacion de turnos o torneos: Los complejos publican los turnos disponibles en las hisotorias de su pagina de instragram, detallando el dia y el horario, al igual que los torneos
+**Ventajas**
+
+* **Alcance amplio: Las redes sociales tienen un gran número de usuarios, lo que aumenta la visibilidad de los turnos o torneos.**
+* **Sin costo: Publicar en historias de Instagram o redes sociales no tiene ningún costo para los complejos.**
+* **Interacción inmediata: Los usuarios pueden responder rápidamente a las publicaciones y reservar a través de mensajes directos.**
+
+**Desventajas**
+
+* Información efímera: Las historias de Instagram desaparecen en 24 horas, lo que puede hacer que los jugadores pierdan la oportunidad de ver la información
+* Falta de organización: Las redes sociales no están diseñadas para gestionar reservas de manera eficiente, lo que puede generar confusiones o sobrecargas de mensajes
+* Dependencia de seguidores: Si un complejo tiene pocos seguidores, es posible que no llegue a una audiencia lo suficientemente amplia
 
 # 3. Identificación de usuarios
 ### 3. a Clases de usuario
