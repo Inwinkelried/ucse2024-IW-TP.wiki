@@ -1,5 +1,9 @@
 ## Diagrama de flujo de estados de usuarios
-![image](https://github.com/user-attachments/assets/4cb0c34a-d335-4058-838e-d2eaad1edd03)
+El usuario es capaz de suspenderse,reactivarse y eliminarse a el mismo
+El admin es capaz de suspender un usuario a partir de un periodo de inactividad pactado o por alguna norma infrigida, por lo cual en este caso, solo el admin puede reactivarlo, tambien es capaz de eliminarlo
+
+![image](https://github.com/user-attachments/assets/a073328f-9699-44b9-be91-01b16dc52d6f)
+
 
 
 
