@@ -121,7 +121,7 @@ Sofía tiene 35 años, es apasionada por el pádel y lo juega desde hace 5 años
 
 
 # 4. Escenarios de uso
-En todos los escenarios planteados, se supone que el usuario ya pasó por el proceso de registración y validación.
+En todos los escenarios planteados, se supone que el usuario ya pasó por el proceso de registración y validación y que es de tipo de usuario "JUGADOR".
 #### Escenario 1: Reservar una cancha para jugar con amigos
 
 1. El usuario ingresa a la web para reservar un turno.
