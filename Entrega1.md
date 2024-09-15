@@ -100,8 +100,8 @@ Publicacion de turnos o torneos: Los complejos publican los turnos disponibles e
 - **Administrador:**  
   Es el encargado del sitio. Da de alta a los complejos (estos requieren una cuenta especial para acceder al sitio) y delega permisos para el manejo del sitio y los foros.
 
-- **Usuario "Complejo" de canchas:**  
-  Los distintos complejos de canchas utilizan el sitio para ofrecer a los usuarios los turnos disponibles durante la semana, publicitar sus canchas, gestionar los turnos y organizar torneos.
+- **Usuario "manager" de complejo de canchas:**  
+  Los distintos complejos de canchas utilizan el sitio para ofrecer a los usuarios los turnos disponibles durante la semana, publicitar sus canchas, gestionar los turnos y organizar torneos. El manager representa a estos complejos.
 
 - **Usuario jugador de pádel:**  
   Los jugadores utilizan el sitio para reservar una cancha, hablar sobre diversos temas en los foros, buscar consejos, conseguir compañeros o contrincantes para jugar un partido e inscribirse en torneos.
@@ -122,27 +122,32 @@ Sofía tiene 35 años, es apasionada por el pádel y lo juega desde hace 5 años
 
 # 4. Escenarios de uso
 En todos los escenarios planteados, se supone que el usuario ya pasó por el proceso de registración y validación y que es de tipo de usuario "JUGADOR".
+
 #### Escenario 1: Reservar una cancha para jugar con amigos
 
-1. El usuario ingresa a la web para reservar un turno.
-2. Se dirige a la sección “Reservar un turno”, donde visualiza los complejos y las canchas disponibles, con la posibilidad de filtrar según sus preferencias (outdoor o indoor, césped o cemento, canchas con o sin servicio de bar, etc.).
+1. El usuario con el rol “jugador” ingresa a la web para reservar un turno.
+2. Se dirige a la sección “Reservar un turno”, donde visualiza los complejos y las canchas disponibles, con la posibilidad de filtrar según sus preferencias (outdoor o indoor, si prestan o alquilan paletas, si cuentan con vestuarios y duchas, etc.).
 3. El usuario selecciona el complejo deseado y visualiza los horarios disponibles a lo largo de la semana, pudiendo reservar un turno con hasta dos semanas de anticipación.
-4. El usuario selecciona el turno que desea reservar. Si nunca ha reservado en ese lugar, deberá realizar una seña para hacer efectiva la reserva. En ambos casos, el usuario debe esperar la confirmación por parte del complejo.
-5. Una vez confirmada la reserva, el turno se añade a la sección “Mis turnos” del usuario.
-6. **Opcional:** Después de reservar el turno, el usuario puede dirigirse a la sección “Mis turnos” y elegir “Buscar gente” para completar los cupos faltantes. El usuario puede especificar quién puede asistir al turno (masculino, femenino, mixto, indistinto).
+4. El usuario selecciona el turno que desea reservar. Si nunca ha reservado en ese lugar, deberá realizar una seña para hacer efectiva la reserva. Para esto, dispondrá de los datos del complejo, con el que deberá comunicarse para abonar.
+5. El usuario debe esperar la confirmación por parte del usuario manager del complejo.
+6. Una vez confirmada la reserva por el manager del complejo, el turno se añade a la sección “Mis turnos” del usuario. El usuario recibe, a su vez, una notificación por email con la confirmación.
+7. Opcional: Después de reservar el turno, el usuario puede dirigirse a la sección “Mis turnos” y elegir “Buscar gente” para completar los cupos faltantes. El usuario puede especificar quién puede asistir al turno (masculino, femenino, mixto, indistinto).
+
 
 #### Escenario 2: Unirse a un turno existente
 
-1. El usuario desea jugar un turno durante la semana, pero sus amigos no pueden. Entonces, accede a la web para buscar un turno al que sumarse.
+1. El usuario con rol “jugador” desea jugar un turno durante la semana, pero sus amigos no pueden. Entonces, accede a la web para buscar un turno al que sumarse.
 2. El usuario ingresa a la sección “Me sumo”, donde otros usuarios publican “propuestas” de turnos en los que les falta gente para completarlo.
-3. El usuario puede visualizar una lista de turnos disponibles en los que falta gente, con la posibilidad de filtrar por categoría, tipo de cancha, género de los contrincantes (masculino, femenino, mixto, indistinto), posición faltante, etc.
+3. El jugador puede visualizar una lista de turnos disponibles en los que falta gente, con la posibilidad de filtrar por categoría, tipo de cancha, género de los contrincantes (masculino, femenino, mixto, indistinto), posición faltante, etc.
 4. El usuario elige un turno adecuado a sus necesidades y aptitudes de juego.
-5. El usuario selecciona “voy” y espera la confirmación por parte del organizador.
-6. Una vez confirmado, el usuario y el organizador del turno acceden a sus datos de contacto.
+5. El usuario selecciona la opción “voy” y espera la confirmación por parte del organizador, que es otro usuario con el rol de “jugador”. Esto dispara una notificación por email a la casilla del organizador.
+6. El organizador visualiza la solicitud, y la confirma o rechaza. Se envía una notificación por email al usuario solicitante y al dueño del turno con la respuesta.
+7. Si la solicitud para unirse al turno fue aceptada, el usuario y el organizador del turno acceden a sus respectivos datos de contacto, los cuales se encontrarán en el  email con la confirmación del turno.
+
 
 #### Escenario 3: Buscar recomendaciones en el foro
 
-1. El usuario, cuya paleta no aguanta un turno más, desea buscar recomendaciones para adquirir una nueva, por lo que se dirige al foro de la web para conversar con los demás usuarios.
+1. El usuario, que puede tener cualquier rol (jugador o manager), cuya paleta no aguanta un turno más, desea buscar recomendaciones para adquirir una nueva, por lo que se dirige al foro de la web para conversar con los demás usuarios.
 2. El usuario ingresa a la sección “Discusiones”, donde puede ver todas las charlas iniciadas por otros usuarios.
 3. El usuario busca en las charlas activas alguna discusión sobre paletas con las características que desea, pero no encuentra nada relevante.
 4. El usuario genera una nueva discusión con un título y una descripción.
