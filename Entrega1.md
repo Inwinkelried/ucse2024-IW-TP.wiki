@@ -6,7 +6,7 @@ El proyecto se basa en una página web dedicada a jugadores de pádel, con el ob
 Además, las personas podrán formar una comunidad, conocer gente nueva participando en turnos, o interactuar a través de foros de discusión, los cuales estarán abiertos a diversos temas relacionados con el deporte.
 # 2. Análisis competitivo
 ## Online
-Actualmente, no existen alternativas a esta solución que presenten características como la de invitar a gente, aunque sí hay alternativas en cuanto a turneros online.
+Actualmente, no existen alternativas a esta sol ución que presenten características como la de invitar a gente, aunque sí hay alternativas en cuanto a turneros online.
 
 **Donde Juego App:**  
 Un turnero de canchas simple, utilizado a nivel local por un complejo de pádel.
@@ -57,32 +57,32 @@ En nuestra ciudad, solo se utilizan dos de estos medios: redes sociales y Donde 
 Reserva de turnos de manera presencial: Los usuarios hacen la reserva del turno de forma presencial en el club correspondiente.
 
 - **Ventajas**
-  - * Interacción: A través de esto se genera una interacción entre usuarios y dueños.
-  - * Tiempo real: Obtengo una respuesta inmediata por parte del propietario, no tengo que esperar para la confirmación del turno.
-  - * Posibilidad de encontrar compañeros: Al interactuar en el club, puedo buscar gente de mi nivel que esté interesada en jugar.
-  - * No tiene costo.
+  -  Interacción: A través de esto se genera una interacción entre usuarios y dueños.
+  -  Tiempo real: Obtengo una respuesta inmediata por parte del propietario, no tengo que esperar para la confirmación del turno.
+  -  Posibilidad de encontrar compañeros: Al interactuar en el club, puedo buscar gente de mi nivel que esté interesada en jugar.
+  -  No tiene costo.
 
 
 **Desventajas**
-  - * Tiempo: Cada vez que quiero reservar un turno, debo ir hasta el club para hacerlo.
-  - * No estar al tanto de eventos, días que el club no abre,  torneos, turnos que se liberan y son publicados a la brevedad, etc.
-  - * Posibilidades de no encontrar turnos: Al no disponer de los turnos en tiempo real, puedo ir hasta el club a reservar un turno y que este ya no esté.
+  -  Tiempo: Cada vez que quiero reservar un turno, debo ir hasta el club para hacerlo.
+  -  No estar al tanto de eventos, días que el club no abre,  torneos, turnos que se liberan y son publicados a la brevedad, etc.
+  -  Posibilidades de no encontrar turnos: Al no disponer de los turnos en tiempo real, puedo ir hasta el club a reservar un turno y que este ya no esté.
 
 Llamada telefónica: Se puede llamar directamente a los clubes para reservar una cancha
 
 **Ventajas**
 
-  - * Interacción: A través de esto se genera una interacción entre usuarios y dueños.
-  - * Resolución de consultas en el momento: Si tenemos alguna duda, podemos resolverla directamente con los dueños del complejo
-  - * Respuesta en el momento: Se obtiene una respuesta rápido respecto a la reserva  y la disponibilidad
-  - * Prioridad: Muchos complejos y clubes que toman reservas vía web y de forma presencial o telefónica, dándole prioridad a estas últimas. 
+  -  Interacción: A través de esto se genera una interacción entre usuarios y dueños.
+  -  Resolución de consultas en el momento: Si tenemos alguna duda, podemos resolverla directamente con los dueños del complejo
+  -  Respuesta en el momento: Se obtiene una respuesta rápido respecto a la reserva  y la disponibilidad
+  -  Prioridad: Muchos complejos y clubes que toman reservas vía web y de forma presencial o telefónica, dándole prioridad a estas últimas. 
 
 
  **Desventajas**
 
-  - * Gasto adicional: Hacer una llamada telefónica conlleva gastos adicionales.
-  - * Necesidad de un teléfono.
-  - * Tener los datos del complejo: Hay que tener los datos del complejo guardados o en su defecto tener acceso a internet para buscarlos.
+  -  Gasto adicional: Hacer una llamada telefónica conlleva gastos adicionales.
+  -  Necesidad de un teléfono.
+  -  Tener los datos del complejo: Hay que tener los datos del complejo guardados o en su defecto tener acceso a internet para buscarlos.
 
  
 
@@ -90,15 +90,15 @@ Boca en boca: Los usuarios que buscan jugar hablan con amigos o conocidos para a
 
 **Ventajas**
 
-  - * Interacción : A través de esto se genera interacción, conociendo más personas y ampliando el abanico de gente con la que se puede jugar.
-  - * No tiene costo.
-  - * Confianza: Hablar personalmente con la persona que viene a jugar inspira más confianza (Por ejemplo, contra una aplicación en la que no se quien está del otro lado).
+  -  Interacción : A través de esto se genera interacción, conociendo más personas y ampliando el abanico de gente con la que se puede jugar.
+  -  No tiene costo.
+  -  Confianza: Hablar personalmente con la persona que viene a jugar inspira más confianza (Por ejemplo, contra una aplicación en la que no se quien está del otro lado).
 
 **Desventajas**
 
-  - * No sirve ante urgencias: Si uno de los participantes de un turno se da de baja 1 hora antes del mismo, es muy difícil buscar a otra persona.
-  - * Si no tengo muchos conocidos o soy nuevo en el ambiente, es muy difícil encontrar gente a través de este método.
-  - * Dificultad a la hora de jugar: Al no saber el nivel de otro jugador o no tener un punto de referencia, los partidos pueden ser muy poco llevaderos.
+  -  No sirve ante urgencias: Si uno de los participantes de un turno se da de baja 1 hora antes del mismo, es muy difícil buscar a otra persona.
+  -  Si no tengo muchos conocidos o soy nuevo en el ambiente, es muy difícil encontrar gente a través de este método.
+  -  Dificultad a la hora de jugar: Al no saber el nivel de otro jugador o no tener un punto de referencia, los partidos pueden ser muy poco llevaderos.
 
 
 
