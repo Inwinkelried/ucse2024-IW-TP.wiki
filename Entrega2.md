@@ -3,8 +3,7 @@
 * El administrador es capaz de suspender a un usuario a partir de un periodo de inactividad estipulado o por infringir alguna regla. Además, una vez suspendido, podrá reactivarlo. También es capaz de eliminarlo sin necesidad de pasar por la instancia de suspensión.
 
 
-
-![Diagrama sin título-Página-1 drawio (1)](https://github.com/user-attachments/assets/0b33ab63-89ff-4865-a8e6-88ccaaf48eae)
+![flujo-paginas drawio](https://github.com/user-attachments/assets/59c390b2-5b81-4a4c-b337-6f58971e3763)
 
 
 
