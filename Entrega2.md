@@ -9,4 +9,5 @@
 ## Diagrama de flujo de paginas
 
 
-![flujo-paginas drawio](https://github.com/user-attachments/assets/f814765f-49ee-46cd-b25c-2939cc8141d7)
+
+![Flujo de paginas drawio(1)](https://github.com/user-attachments/assets/146d3604-d9f1-4325-a794-a5f7c4ed084e)
